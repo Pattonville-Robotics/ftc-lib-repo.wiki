@@ -27,7 +27,7 @@ The `vuforia-incomplete` artifact is the `Vuforia.jar` without native C++ depend
 ### Example command
 
 ```
-mvn install:install-file -Dfile=../ftc_app/libs/FtcCommon-release.aar -Dsources=../ftc_app/libs/FtcCommon-release-sources.jar -DlocalRepositoryPath=. -DartifactId=org.first.ftc -DgroupId=ftc-common -Dversion=3.4
+mvn install:install-file -Dfile=ftc_app/libs/FtcCommon-release.aar -Dsources=ftc_app/libs/FtcCommon-release-sources.jar -DlocalRepositoryPath=ftc-lib-repo/ -DartifactId=ftc-common -DgroupId=org.first.ftc -Dversion=3.5 -Dpackaging=aar
 ```
 
 This command assumes that you are located in the root of the `ftc-lib-repo` repository and have the `ftc_app` repository cloned. If there is no `sources` `.jar`, the `-Dsources` flag can be removed.
